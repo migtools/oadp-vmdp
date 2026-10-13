@@ -49,6 +49,7 @@ func (c *commandBlobStats) run(ctx context.Context, rep repo.DirectRepository) e
 			totalSize += b.Length
 
 			count++
+
 			if count%10000 == 0 {
 				log(ctx).Infof("Got %v blobs...", count)
 			}
