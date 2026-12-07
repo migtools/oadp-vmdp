@@ -47,6 +47,7 @@ func (c *commandBlobStats) run(ctx context.Context, rep repo.DirectRepository) e
 		blob.ID(c.prefix),
 		func(b blob.Metadata) error {
 			totalSize += b.Length
+
 			count++
 
 			if count%10000 == 0 {

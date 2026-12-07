@@ -49,3 +49,9 @@ https://nodejs.org/dist/v22.15.1/node-v22.15.1-linux-arm64.tar.gz: eb3f232b83dfe
 https://nodejs.org/dist/v22.15.1/node-v22.15.1-linux-armv7l.tar.gz: 346426e2bca62c98fb12213c39e80b0e349d7620238f74b7208d12e18fde87fd
 https://nodejs.org/dist/v22.15.1/node-v22.15.1-linux-x64.tar.gz: f4b8eec683708acb1a2a73c7182ba2de5466a5dd5f705934a0830903df28821c
 https://nodejs.org/dist/v22.15.1/node-v22.15.1-win-x64.zip: 7c7997d6ef2efd9525a54b033fc0be6f22549a5905f5da6573a41e61a436a1b5
+https://github.com/golangci/golangci-lint/releases/download/v2.9.0/golangci-lint-2.9.0-darwin-amd64.tar.gz: ba29a353be54a74c45946763983808dc8305eeeca73db1761b5ab112f87f8157
+https://github.com/golangci/golangci-lint/releases/download/v2.9.0/golangci-lint-2.9.0-darwin-arm64.tar.gz: a86eabba3507deddd21f2a01a1df2a0ee5bc5c8178d4165cdcaaad8597358760
+https://github.com/golangci/golangci-lint/releases/download/v2.9.0/golangci-lint-2.9.0-linux-amd64.tar.gz: 493aaaca2eba6c8bcef847d92716bbd91bbac4b22cdbb0ab5b6a581b32946091
+https://github.com/golangci/golangci-lint/releases/download/v2.9.0/golangci-lint-2.9.0-linux-arm64.tar.gz: 94e80cdb51c73c20a313bd3afa1fb23137728813c19fd730248a1e8678fcc46d
+https://github.com/golangci/golangci-lint/releases/download/v2.9.0/golangci-lint-2.9.0-linux-armv6.tar.gz: 8069577cbc0eb45fdaa32ec882772cc875c18e2379e6aaec021349ff611a2b28
+https://github.com/golangci/golangci-lint/releases/download/v2.9.0/golangci-lint-2.9.0-windows-amd64.zip: 130fca8fa959eb840267c5e231f030a948e0de1e768bf6a31785505d1061632c
